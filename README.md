@@ -29,4 +29,4 @@ A sleek, zero-signup, single-page music streaming web app built with a Midnight 
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/YOUR-GITHUB-USERNAME/sonix-web.git](https://github.com/YOUR-GITHUB-USERNAME/sonix-web.git)
+   git clone [https://github.com/sachinyogi238/sonix-web.git](https://github.com/sachinyogi238/sonix-web.git)
