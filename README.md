@@ -25,6 +25,15 @@ A sleek, zero-signup, single-page music streaming web app built with a Midnight 
 
 ---
 
+## 📱 Download Android App
+
+Download the latest APK directly from GitHub Releases:
+
+[![Download Sonix APK](https://img.shields.io/badge/Download-Sonix%20APK-8b5cf6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sachinyogi238/sonix-web/releases/latest)
+
+1. Tap the button above and download the `.apk` file under **Assets**.
+2. Open the downloaded file on your Android phone and allow **Install unknown apps** if prompted.
+
 ## 🚀 Run Locally or Self-Host
 
 1. Clone this repository:
